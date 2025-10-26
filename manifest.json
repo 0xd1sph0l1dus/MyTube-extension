@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Distraction Blocker",
+  "version": "1.0",
+  "description": "Hides distracting elements from YouTube's interface such as Shorts and the home page",
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

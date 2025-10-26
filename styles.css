@@ -1,0 +1,35 @@
+/* YouTube Distraction Blocker - CSS Styles */
+/* Styles to hide elements in a more robust way */
+
+/* Hide home page */
+ytd-browse[page-subtype="home"] {
+  display: none !important;
+}
+
+/* Hide Shorts tab */
+ytd-guide-entry-renderer a[href="/shorts"],
+ytd-mini-guide-entry-renderer a[href="/shorts"] {
+  display: none !important;
+}
+
+/* Hide Shorts content */
+ytd-reel-shelf-renderer,
+ytd-reel-item-renderer,
+ytd-rich-section-renderer:has(ytd-reel-shelf-renderer),
+ytd-rich-item-renderer:has(ytd-shorts-lockup-view-model) {
+  display: none !important;
+}
+
+/* Hide Shorts suggestions in the feed */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-rich-item-renderer:has(ytd-shorts-lockup-view-model) {
+  display: none !important;
+}
+
+/* Hide other distracting elements */
+ytd-rich-section-renderer:has(ytd-feed-nudge-renderer),
+ytd-statement-banner-renderer,
+ytd-banner-promo-renderer,
+ytd-inline-badge-renderer:has([label="Shorts"]) {
+  display: none !important;
+}
